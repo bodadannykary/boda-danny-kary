@@ -386,22 +386,9 @@ video{
   ></video>
 
   <div class="actions">
-
-    <button
-      class="primary"
-      onclick="downloadVideo()"
-    >
-      ⬇️ Guardar
-    </button>
-
-    <button
-      class="secondary"
-      onclick="again()"
-    >
-      🔄 Repetir
-    </button>
-
-  </div>
+  <button class="primary" onclick="newChallenge()">🎡 Girar otra vez</button>
+  <button class="secondary" onclick="again()">🔄 Repetir</button>
+</div>
 
   <p class="small">
     Tu video se enviará al álbum privado de los novios.
@@ -796,7 +783,11 @@ function downloadVideo(){
 
 }
 
-
+  function newChallenge(){
+  $("review").classList.add("hidden");
+  $("game").classList.remove("hidden");
+}
+  
 function again(){
 
   $("review")
